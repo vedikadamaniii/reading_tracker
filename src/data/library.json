@@ -1143,9 +1143,9 @@
     "rating": 4.5,
     "date_started": "2025-05-11",
     "date_finished": "2025-05-11",
-    "cover_url": null,
-    "google_books_id": null,
-    "page_count": null,
+    "cover_url": "https://books.google.com/books/content?id=eyXXEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "eyXXEAAAQBAJ",
+    "page_count": 425,
     "series_name": null,
     "series_order": null,
     "notes": null,
@@ -3447,8 +3447,8 @@
     "rating": 3.5,
     "date_started": "2026-07-01",
     "date_finished": "2026-07-02",
-    "cover_url": null,
-    "google_books_id": null,
+    "cover_url": "https://books.google.com/books/content?id=vMen0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "vMen0AEACAAJ",
     "page_count": null,
     "series_name": "Lovely...",
     "series_order": 1,
@@ -3821,10 +3821,10 @@
     "title": "The Defender",
     "author": "Ana Huang",
     "genre": "Romance",
-    "status": "reading",
-    "rating": null,
+    "status": "finished",
+    "rating": 3.5,
     "date_started": "2026-11-18",
-    "date_finished": null,
+    "date_finished": "2026-11-19",
     "cover_url": "https://books.google.com/books/content?id=KyLw0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
     "google_books_id": "KyLw0AEACAAJ",
     "page_count": 455,
@@ -3832,6 +3832,204 @@
     "series_order": 2,
     "notes": null,
     "created_at": "2024-01-01T03:32:00.000Z"
+  },
+  {
+    "id": "62030384-b7ba-4896-b558-57b66117b05d",
+    "source_key": "the keeper|ana huang",
+    "title": "The Keeper",
+    "author": "Ana Huang",
+    "genre": "Romance",
+    "status": "finished",
+    "rating": 4,
+    "date_started": "2026-11-19",
+    "date_finished": "2026-11-20",
+    "cover_url": "https://books.google.com/books/content?id=m9Cl0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "m9Cl0QEACAAJ",
+    "page_count": null,
+    "series_name": "Gods of the Game",
+    "series_order": 3,
+    "notes": null,
+    "created_at": "2024-01-01T03:33:00.000Z"
+  },
+  {
+    "id": "dc08fc0d-18b5-4208-8ef8-7325b672c7c2",
+    "source_key": "wild love|elsie silver",
+    "title": "Wild Love",
+    "author": "Elsie Silver",
+    "genre": "Romance",
+    "status": "finished",
+    "rating": 4.5,
+    "date_started": "2026-11-20",
+    "date_finished": "2026-11-22",
+    "cover_url": "https://books.google.com/books/content?id=z9zj0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "z9zj0AEACAAJ",
+    "page_count": null,
+    "series_name": "Rosehill",
+    "series_order": 1,
+    "notes": null,
+    "created_at": "2024-01-01T03:34:00.000Z"
+  },
+  {
+    "id": "8861b3a4-f5a1-4a0d-a4ca-cbbbbc1a707d",
+    "source_key": "wild eyes|elsie silver",
+    "title": "Wild Eyes",
+    "author": "Elsie Silver",
+    "genre": "Romance",
+    "status": "finished",
+    "rating": 4,
+    "date_started": "2026-11-22",
+    "date_finished": "2026-11-23",
+    "cover_url": "https://books.google.com/books/content?id=t8gG0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "t8gG0QEACAAJ",
+    "page_count": null,
+    "series_name": "Rosehill",
+    "series_order": 2,
+    "notes": null,
+    "created_at": "2024-01-01T03:35:00.000Z"
+  },
+  {
+    "id": "d0ec9927-2c8b-4dd6-8ac5-ddbb7b8e09c3",
+    "source_key": "wild side|elsie silver",
+    "title": "Wild Side",
+    "author": "Elsie Silver",
+    "genre": "Romance",
+    "status": "finished",
+    "rating": 4.5,
+    "date_started": "2026-11-23",
+    "date_finished": "2026-11-24",
+    "cover_url": "https://books.google.com/books/content?id=4TUI0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "4TUI0QEACAAJ",
+    "page_count": null,
+    "series_name": "Rosehill",
+    "series_order": 3,
+    "notes": null,
+    "created_at": "2024-01-01T03:36:00.000Z"
+  },
+  {
+    "id": "7271bd8c-25fd-4f0a-b925-dd51780d2c02",
+    "source_key": "wild card|elsie silver",
+    "title": "Wild Card",
+    "author": "Elsie Silver",
+    "genre": "Romance",
+    "status": "finished",
+    "rating": 4,
+    "date_started": "2026-11-24",
+    "date_finished": "2026-11-26",
+    "cover_url": "https://books.google.com/books/content?id=NOUb0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "NOUb0QEACAAJ",
+    "page_count": 426,
+    "series_name": "Rosehill",
+    "series_order": 4,
+    "notes": null,
+    "created_at": "2024-01-01T03:37:00.000Z"
+  },
+  {
+    "id": "3f90073d-53e2-0e73-32fa-ecddc25284fc",
+    "source_key": "the sixth faction|veronica roth",
+    "title": "The Sixth Faction",
+    "author": "Veronica Roth",
+    "genre": "Dystopian Sci Fi",
+    "status": "finished",
+    "rating": 4.5,
+    "date_started": "2026-11-26",
+    "date_finished": "2026-11-29",
+    "cover_url": "https://books.google.com/books/content?id=CprREQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "CprREQAAQBAJ",
+    "page_count": 528,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T03:38:00.000Z"
+  },
+  {
+    "id": "c029eb29-5489-4a87-af7a-bc5e2bcd8297",
+    "source_key": "the irresistible urge to fall for your enemy|brigitte knightley",
+    "title": "The Irresistible Urge To Fall For Your Enemy",
+    "author": "Brigitte Knightley",
+    "genre": "Fantasy Romance",
+    "status": "finished",
+    "rating": 4.5,
+    "date_started": "2026-11-29",
+    "date_finished": "2026-11-30",
+    "cover_url": "https://books.google.com/books/content?id=A3O-EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "A3O-EQAAQBAJ",
+    "page_count": 401,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T03:39:00.000Z"
+  },
+  {
+    "id": "9924a6e7-b018-45eb-0cb0-e738a5081a1c",
+    "source_key": "the exquisite torment of loving your enemy|brigitte knightley",
+    "title": "The Exquisite Torment Of Loving Your Enemy",
+    "author": "Brigitte Knightley",
+    "genre": "Fantasy Romance",
+    "status": "finished",
+    "rating": 5,
+    "date_started": "2026-11-30",
+    "date_finished": "2026-12-01",
+    "cover_url": "https://books.google.com/books/content?id=U9KSEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "U9KSEQAAQBAJ",
+    "page_count": 403,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T03:40:00.000Z"
+  },
+  {
+    "id": "729b03e7-882f-317a-63d3-a59fef6891e2",
+    "source_key": "whistler|ann patchett",
+    "title": "Whistler",
+    "author": "Ann Patchett",
+    "genre": "Contemporary Fiction",
+    "status": "finished",
+    "rating": 5,
+    "date_started": "2026-12-01",
+    "date_finished": "2026-12-02",
+    "cover_url": "https://books.google.com/books/content?id=Uiyi0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "Uiyi0QEACAAJ",
+    "page_count": 246,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T03:41:00.000Z"
+  },
+  {
+    "id": "2e9cf67e-865b-4967-8720-6e2b97e51da9",
+    "source_key": "long way down|krista ritchie",
+    "title": "Long Way Down",
+    "author": "Krista Ritchie",
+    "genre": "Romance",
+    "status": "finished",
+    "rating": 4,
+    "date_started": "2026-12-03",
+    "date_finished": "2026-12-04",
+    "cover_url": "https://books.google.com/books/content?id=TdT5DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "TdT5DwAAQBAJ",
+    "page_count": 671,
+    "series_name": "Addicted",
+    "series_order": 8,
+    "notes": null,
+    "created_at": "2024-01-01T03:42:00.000Z"
+  },
+  {
+    "id": "37f80b32-1c5b-a97f-1b44-febeaff2aefe",
+    "source_key": "a court of thorns and roses|sarah j mass",
+    "title": "A Court of Thorns and Roses",
+    "author": "Sarah J Mass",
+    "genre": "Fantasy Romance",
+    "status": "reading",
+    "rating": null,
+    "date_started": "2026-12-05",
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=E-kdBQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "E-kdBQAAQBAJ",
+    "page_count": 486,
+    "series_name": "A Court of Thorns and Roses",
+    "series_order": 1,
+    "notes": null,
+    "created_at": "2024-01-01T03:43:00.000Z"
   },
   {
     "id": "71c7215f-c765-4ed4-a5dd-9448c6b1e5c5",
@@ -3849,25 +4047,7 @@
     "series_name": "Kings of Sin",
     "series_order": 7,
     "notes": null,
-    "created_at": "2024-01-01T03:33:00.000Z"
-  },
-  {
-    "id": "62030384-b7ba-4896-b558-57b66117b05d",
-    "source_key": "the keeper|ana huang",
-    "title": "The Keeper",
-    "author": "Ana Huang",
-    "genre": "Romance",
-    "status": "tbr",
-    "rating": null,
-    "date_started": null,
-    "date_finished": null,
-    "cover_url": "https://books.google.com/books/content?id=m9Cl0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-    "google_books_id": "m9Cl0QEACAAJ",
-    "page_count": null,
-    "series_name": "Gods of the Game",
-    "series_order": 3,
-    "notes": null,
-    "created_at": "2024-01-01T03:34:00.000Z"
+    "created_at": "2024-01-01T03:44:00.000Z"
   },
   {
     "id": "edd06fa9-7ae3-4f5a-b8b5-ce707e7720d7",
@@ -3885,7 +4065,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:35:00.000Z"
+    "created_at": "2024-01-01T03:45:00.000Z"
   },
   {
     "id": "d5bce8bc-63ce-43e2-8ca5-89c7587f6526",
@@ -3903,7 +4083,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:36:00.000Z"
+    "created_at": "2024-01-01T03:46:00.000Z"
   },
   {
     "id": "0fa0408b-5187-4d03-a2bd-ed0aabaa034d",
@@ -3921,7 +4101,61 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:37:00.000Z"
+    "created_at": "2024-01-01T03:47:00.000Z"
+  },
+  {
+    "id": "2dd848b7-d052-d45e-e478-d7c06db88c38",
+    "source_key": "say you'll remember me|abby jimenez",
+    "title": "Say You'll Remember Me",
+    "author": "Abby Jimenez",
+    "genre": "Romance",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=NnMTEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "NnMTEQAAQBAJ",
+    "page_count": 378,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T03:48:00.000Z"
+  },
+  {
+    "id": "a47cae9b-b23d-2e36-6ad8-48c93e2b5a83",
+    "source_key": "the night we met|abby jimenez",
+    "title": "The Night We Met",
+    "author": "Abby Jimenez",
+    "genre": "Romance",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=bBqV0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "bBqV0QEACAAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T03:49:00.000Z"
+  },
+  {
+    "id": "1719721b-3e02-4520-1892-163fdf87c404",
+    "source_key": "feels like falling|abby jimenez",
+    "title": "Feels Like Falling",
+    "author": "Abby Jimenez",
+    "genre": "Romance",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=uiT80QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "uiT80QEACAAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T03:50:00.000Z"
   },
   {
     "id": "582e3314-37bb-434c-b758-fd71c8c0fcf4",
@@ -3939,7 +4173,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:38:00.000Z"
+    "created_at": "2024-01-01T03:51:00.000Z"
   },
   {
     "id": "4e42b743-4170-4c5c-ac5b-45b2229aba55",
@@ -3957,7 +4191,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:39:00.000Z"
+    "created_at": "2024-01-01T03:52:00.000Z"
   },
   {
     "id": "53770d9c-250f-4020-9aaa-f62e7a2f1fb9",
@@ -3975,7 +4209,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:40:00.000Z"
+    "created_at": "2024-01-01T03:53:00.000Z"
   },
   {
     "id": "e24184fd-2757-4e29-9210-8cd28de38a7d",
@@ -3993,7 +4227,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:41:00.000Z"
+    "created_at": "2024-01-01T03:54:00.000Z"
   },
   {
     "id": "fa64a507-d98d-45e9-ba8a-c017cb9bf790",
@@ -4011,7 +4245,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:42:00.000Z"
+    "created_at": "2024-01-01T03:55:00.000Z"
   },
   {
     "id": "71a27054-5f2b-4869-aa5d-170226a5dd67",
@@ -4029,7 +4263,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:43:00.000Z"
+    "created_at": "2024-01-01T03:56:00.000Z"
   },
   {
     "id": "6b46e860-d1da-431a-8972-31cbcb8621bf",
@@ -4047,7 +4281,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:44:00.000Z"
+    "created_at": "2024-01-01T03:57:00.000Z"
   },
   {
     "id": "0c358127-621f-4b5b-8ff8-2c832a4f48cb",
@@ -4065,7 +4299,7 @@
     "series_name": "Once Upon a Broken Heart",
     "series_order": 1,
     "notes": null,
-    "created_at": "2024-01-01T03:45:00.000Z"
+    "created_at": "2024-01-01T03:58:00.000Z"
   },
   {
     "id": "6200a1f3-f03c-4f21-b3eb-554988c589ff",
@@ -4083,7 +4317,7 @@
     "series_name": "Once Upon a Broken Heart",
     "series_order": 2,
     "notes": null,
-    "created_at": "2024-01-01T03:46:00.000Z"
+    "created_at": "2024-01-01T03:59:00.000Z"
   },
   {
     "id": "cb724b3f-d578-40f7-bc9b-edd9cedb3b0f",
@@ -4101,7 +4335,7 @@
     "series_name": "Once Upon a Broken Heart",
     "series_order": 3,
     "notes": null,
-    "created_at": "2024-01-01T03:47:00.000Z"
+    "created_at": "2024-01-01T04:00:00.000Z"
   },
   {
     "id": "6ca3916c-ba01-4c35-8930-0226ea816bf7",
@@ -4119,7 +4353,7 @@
     "series_name": "Bridgertons",
     "series_order": 5,
     "notes": null,
-    "created_at": "2024-01-01T03:48:00.000Z"
+    "created_at": "2024-01-01T04:01:00.000Z"
   },
   {
     "id": "cedde31f-2eed-4a57-9efd-f985c1c26bcb",
@@ -4137,7 +4371,7 @@
     "series_name": "Bridgertons",
     "series_order": 6,
     "notes": null,
-    "created_at": "2024-01-01T03:49:00.000Z"
+    "created_at": "2024-01-01T04:02:00.000Z"
   },
   {
     "id": "caf4a93f-e7e7-4050-b08f-f3430fef3522",
@@ -4155,7 +4389,7 @@
     "series_name": "Bridgertons",
     "series_order": 7,
     "notes": null,
-    "created_at": "2024-01-01T03:50:00.000Z"
+    "created_at": "2024-01-01T04:03:00.000Z"
   },
   {
     "id": "f4cec6ab-86a4-432d-9422-b801967df095",
@@ -4173,7 +4407,7 @@
     "series_name": "Bridgertons",
     "series_order": 8,
     "notes": null,
-    "created_at": "2024-01-01T03:51:00.000Z"
+    "created_at": "2024-01-01T04:04:00.000Z"
   },
   {
     "id": "bae39a61-eab5-4631-ad84-528759bda69f",
@@ -4191,7 +4425,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:52:00.000Z"
+    "created_at": "2024-01-01T04:05:00.000Z"
   },
   {
     "id": "ecdeb784-82b8-499a-b352-c6485bcff934",
@@ -4209,7 +4443,7 @@
     "series_name": "Briar U",
     "series_order": 3,
     "notes": null,
-    "created_at": "2024-01-01T03:53:00.000Z"
+    "created_at": "2024-01-01T04:06:00.000Z"
   },
   {
     "id": "dc83674a-1cbc-4880-8d9e-c4b6853ec8a2",
@@ -4227,7 +4461,7 @@
     "series_name": "Lovely...",
     "series_order": 2,
     "notes": null,
-    "created_at": "2024-01-01T03:54:00.000Z"
+    "created_at": "2024-01-01T04:07:00.000Z"
   },
   {
     "id": "6a0896c0-7f5c-40ba-b8fb-1de910abecfd",
@@ -4245,7 +4479,7 @@
     "series_name": "Lovely...",
     "series_order": 3,
     "notes": null,
-    "created_at": "2024-01-01T03:55:00.000Z"
+    "created_at": "2024-01-01T04:08:00.000Z"
   },
   {
     "id": "89b15bd9-8584-4755-b0aa-d751a549f287",
@@ -4263,7 +4497,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T03:56:00.000Z"
+    "created_at": "2024-01-01T04:09:00.000Z"
   },
   {
     "id": "3a08d201-b6ed-4c0f-ae48-8bcf9d1d9314",
@@ -4281,7 +4515,7 @@
     "series_name": "Crescent City",
     "series_order": 1,
     "notes": null,
-    "created_at": "2024-01-01T03:57:00.000Z"
+    "created_at": "2024-01-01T04:10:00.000Z"
   },
   {
     "id": "5cc705f4-c666-4906-8635-80342ccda125",
@@ -4299,7 +4533,7 @@
     "series_name": "Crescent City",
     "series_order": 2,
     "notes": null,
-    "created_at": "2024-01-01T03:58:00.000Z"
+    "created_at": "2024-01-01T04:11:00.000Z"
   },
   {
     "id": "bc7fee00-d6e4-44dd-8e1e-ce9c0cadc56d",
@@ -4317,7 +4551,7 @@
     "series_name": "Crescent City",
     "series_order": 3,
     "notes": null,
-    "created_at": "2024-01-01T03:59:00.000Z"
+    "created_at": "2024-01-01T04:12:00.000Z"
   },
   {
     "id": "c0465f99-2943-8e12-af49-aeeab46262be",
@@ -4335,7 +4569,7 @@
     "series_name": "A Court of Thorns and Roses",
     "series_order": 6,
     "notes": null,
-    "created_at": "2024-01-01T04:00:00.000Z"
+    "created_at": "2024-01-01T04:13:00.000Z"
   },
   {
     "id": "5c1d91db-85be-3f57-7bac-a49b148cd70e",
@@ -4353,7 +4587,7 @@
     "series_name": "A Court of Thorns and Roses",
     "series_order": 7,
     "notes": null,
-    "created_at": "2024-01-01T04:01:00.000Z"
+    "created_at": "2024-01-01T04:14:00.000Z"
   },
   {
     "id": "c57664bc-1a6c-4855-b293-b098513cd7f5",
@@ -4371,7 +4605,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:02:00.000Z"
+    "created_at": "2024-01-01T04:15:00.000Z"
   },
   {
     "id": "a8a28b05-7576-4a3a-9ee8-5bda6cd76b52",
@@ -4389,7 +4623,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:03:00.000Z"
+    "created_at": "2024-01-01T04:16:00.000Z"
   },
   {
     "id": "31bf895f-7904-46a8-bec6-04b5e8bb51a3",
@@ -4407,7 +4641,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:04:00.000Z"
+    "created_at": "2024-01-01T04:17:00.000Z"
   },
   {
     "id": "f2614773-98d2-4c42-a1df-8db13633dccc",
@@ -4425,7 +4659,7 @@
     "series_name": "The Empyrean",
     "series_order": 1,
     "notes": null,
-    "created_at": "2024-01-01T04:05:00.000Z"
+    "created_at": "2024-01-01T04:18:00.000Z"
   },
   {
     "id": "c4be9702-fa8f-49e6-bb6a-2251c3193b90",
@@ -4443,7 +4677,7 @@
     "series_name": "The Empyrean",
     "series_order": 2,
     "notes": null,
-    "created_at": "2024-01-01T04:06:00.000Z"
+    "created_at": "2024-01-01T04:19:00.000Z"
   },
   {
     "id": "b2611fab-38f0-4810-a433-619cf9f5cc95",
@@ -4461,7 +4695,7 @@
     "series_name": "The Empyrean",
     "series_order": 3,
     "notes": null,
-    "created_at": "2024-01-01T04:07:00.000Z"
+    "created_at": "2024-01-01T04:20:00.000Z"
   },
   {
     "id": "6cf4a5e8-db2b-4253-9f97-2670e131e698",
@@ -4479,7 +4713,25 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:08:00.000Z"
+    "created_at": "2024-01-01T04:21:00.000Z"
+  },
+  {
+    "id": "03e73fe2-c566-0eee-6e56-a51cf5643656",
+    "source_key": "and now, back to you|b k borrison",
+    "title": "And Now, Back To You",
+    "author": "B K Borrison",
+    "genre": "Romance",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=_cpgEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "_cpgEQAAQBAJ",
+    "page_count": 465,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:22:00.000Z"
   },
   {
     "id": "c171cea4-8057-471f-8094-a118e0940b90",
@@ -4497,25 +4749,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:09:00.000Z"
-  },
-  {
-    "id": "c029eb29-5489-4a87-af7a-bc5e2bcd8297",
-    "source_key": "the irresistible urge to fall for your enemy|brigitte knightley",
-    "title": "The Irresistible Urge To Fall For Your Enemy",
-    "author": "Brigitte Knightley",
-    "genre": "Fantasy Romance",
-    "status": "tbr",
-    "rating": null,
-    "date_started": null,
-    "date_finished": null,
-    "cover_url": "https://books.google.com/books/content?id=A3O-EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
-    "google_books_id": "A3O-EQAAQBAJ",
-    "page_count": 401,
-    "series_name": null,
-    "series_order": null,
-    "notes": null,
-    "created_at": "2024-01-01T04:10:00.000Z"
+    "created_at": "2024-01-01T04:23:00.000Z"
   },
   {
     "id": "bd67c90d-1ea2-4409-bf9c-d79f4e3b391f",
@@ -4533,7 +4767,7 @@
     "series_name": "Alex Stern",
     "series_order": 2,
     "notes": null,
-    "created_at": "2024-01-01T04:11:00.000Z"
+    "created_at": "2024-01-01T04:24:00.000Z"
   },
   {
     "id": "5c65b761-d951-4dd4-803d-1d843ceb572b",
@@ -4551,79 +4785,7 @@
     "series_name": "Alex Stern",
     "series_order": 3,
     "notes": null,
-    "created_at": "2024-01-01T04:12:00.000Z"
-  },
-  {
-    "id": "dc08fc0d-18b5-4208-8ef8-7325b672c7c2",
-    "source_key": "wild love|elsie silver",
-    "title": "Wild Love",
-    "author": "Elsie Silver",
-    "genre": "Romance",
-    "status": "tbr",
-    "rating": null,
-    "date_started": null,
-    "date_finished": null,
-    "cover_url": "https://books.google.com/books/content?id=z9zj0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-    "google_books_id": "z9zj0AEACAAJ",
-    "page_count": null,
-    "series_name": "Rosehill",
-    "series_order": 1,
-    "notes": null,
-    "created_at": "2024-01-01T04:13:00.000Z"
-  },
-  {
-    "id": "8861b3a4-f5a1-4a0d-a4ca-cbbbbc1a707d",
-    "source_key": "wild eyes|elsie silver",
-    "title": "Wild Eyes",
-    "author": "Elsie Silver",
-    "genre": "Romance",
-    "status": "tbr",
-    "rating": null,
-    "date_started": null,
-    "date_finished": null,
-    "cover_url": "https://books.google.com/books/content?id=t8gG0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-    "google_books_id": "t8gG0QEACAAJ",
-    "page_count": null,
-    "series_name": "Rosehill",
-    "series_order": 2,
-    "notes": null,
-    "created_at": "2024-01-01T04:14:00.000Z"
-  },
-  {
-    "id": "d0ec9927-2c8b-4dd6-8ac5-ddbb7b8e09c3",
-    "source_key": "wild side|elsie silver",
-    "title": "Wild Side",
-    "author": "Elsie Silver",
-    "genre": "Romance",
-    "status": "tbr",
-    "rating": null,
-    "date_started": null,
-    "date_finished": null,
-    "cover_url": "https://books.google.com/books/content?id=4TUI0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-    "google_books_id": "4TUI0QEACAAJ",
-    "page_count": null,
-    "series_name": "Rosehill",
-    "series_order": 3,
-    "notes": null,
-    "created_at": "2024-01-01T04:15:00.000Z"
-  },
-  {
-    "id": "7271bd8c-25fd-4f0a-b925-dd51780d2c02",
-    "source_key": "wild card|elsie silver",
-    "title": "Wild Card",
-    "author": "Elsie Silver",
-    "genre": "Romance",
-    "status": "tbr",
-    "rating": null,
-    "date_started": null,
-    "date_finished": null,
-    "cover_url": "https://books.google.com/books/content?id=NOUb0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-    "google_books_id": "NOUb0QEACAAJ",
-    "page_count": 426,
-    "series_name": "Rosehill",
-    "series_order": 4,
-    "notes": null,
-    "created_at": "2024-01-01T04:16:00.000Z"
+    "created_at": "2024-01-01T04:25:00.000Z"
   },
   {
     "id": "976b5c18-cbfc-4b1a-b54b-fd2e361d1d77",
@@ -4641,7 +4803,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:17:00.000Z"
+    "created_at": "2024-01-01T04:26:00.000Z"
   },
   {
     "id": "9a1d588d-01a6-4575-8c74-9471c1c5c71e",
@@ -4659,7 +4821,7 @@
     "series_name": "Perveen Mistry",
     "series_order": 3,
     "notes": null,
-    "created_at": "2024-01-01T04:18:00.000Z"
+    "created_at": "2024-01-01T04:27:00.000Z"
   },
   {
     "id": "e8e6a037-a125-48ef-9598-899ad8c0b811",
@@ -4677,7 +4839,7 @@
     "series_name": "Perveen Mistry",
     "series_order": 4,
     "notes": null,
-    "created_at": "2024-01-01T04:19:00.000Z"
+    "created_at": "2024-01-01T04:28:00.000Z"
   },
   {
     "id": "b39c48df-63d9-4c89-b8d4-c331e6616826",
@@ -4695,7 +4857,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:20:00.000Z"
+    "created_at": "2024-01-01T04:29:00.000Z"
   },
   {
     "id": "0d4d2b69-13f7-4cdf-a3b2-cf23d119c06b",
@@ -4713,7 +4875,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:21:00.000Z"
+    "created_at": "2024-01-01T04:30:00.000Z"
   },
   {
     "id": "dabb7855-9c94-409b-aa55-b6b039ab7d08",
@@ -4731,25 +4893,7 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:22:00.000Z"
-  },
-  {
-    "id": "2e9cf67e-865b-4967-8720-6e2b97e51da9",
-    "source_key": "long way down|krista ritchie",
-    "title": "Long Way Down",
-    "author": "Krista Ritchie",
-    "genre": "Romance",
-    "status": "tbr",
-    "rating": null,
-    "date_started": null,
-    "date_finished": null,
-    "cover_url": "https://books.google.com/books/content?id=TdT5DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
-    "google_books_id": "TdT5DwAAQBAJ",
-    "page_count": 671,
-    "series_name": "Addicted",
-    "series_order": 8,
-    "notes": null,
-    "created_at": "2024-01-01T04:23:00.000Z"
+    "created_at": "2024-01-01T04:31:00.000Z"
   },
   {
     "id": "0076da3b-b1d9-4a8b-bd0e-15ccdd9227fc",
@@ -4767,7 +4911,7 @@
     "series_name": "Addicted",
     "series_order": 10,
     "notes": null,
-    "created_at": "2024-01-01T04:24:00.000Z"
+    "created_at": "2024-01-01T04:32:00.000Z"
   },
   {
     "id": "275293a5-cbd5-4a0b-b8a8-d2e4adf7b74e",
@@ -4785,7 +4929,7 @@
     "series_name": "Aristocrats of London",
     "series_order": 1,
     "notes": null,
-    "created_at": "2024-01-01T04:25:00.000Z"
+    "created_at": "2024-01-01T04:33:00.000Z"
   },
   {
     "id": "845bee41-79c1-48da-b34f-8393e9fd959f",
@@ -4803,7 +4947,7 @@
     "series_name": "Aristocrats of London",
     "series_order": 2,
     "notes": null,
-    "created_at": "2024-01-01T04:26:00.000Z"
+    "created_at": "2024-01-01T04:34:00.000Z"
   },
   {
     "id": "2ffa6e2d-21a2-4e39-af71-158957a2b5af",
@@ -4821,7 +4965,7 @@
     "series_name": "Boys of Tommen",
     "series_order": 1,
     "notes": null,
-    "created_at": "2024-01-01T04:27:00.000Z"
+    "created_at": "2024-01-01T04:35:00.000Z"
   },
   {
     "id": "4fd478f4-3985-44db-bda8-adf72cb635fb",
@@ -4839,7 +4983,7 @@
     "series_name": "Boys of Tommen",
     "series_order": 3,
     "notes": null,
-    "created_at": "2024-01-01T04:28:00.000Z"
+    "created_at": "2024-01-01T04:36:00.000Z"
   },
   {
     "id": "e1bba654-3cd2-499f-972a-9a9c01daa1ca",
@@ -4857,7 +5001,7 @@
     "series_name": "Boys of Tommen",
     "series_order": 2,
     "notes": null,
-    "created_at": "2024-01-01T04:29:00.000Z"
+    "created_at": "2024-01-01T04:37:00.000Z"
   },
   {
     "id": "130635f5-2688-4159-9275-8d7d3c5c0947",
@@ -4875,7 +5019,7 @@
     "series_name": "Boys of Tommen",
     "series_order": 4,
     "notes": null,
-    "created_at": "2024-01-01T04:30:00.000Z"
+    "created_at": "2024-01-01T04:38:00.000Z"
   },
   {
     "id": "4460662c-c470-40eb-a589-b0b5831ee4cc",
@@ -4893,7 +5037,7 @@
     "series_name": "Boys of Tommen",
     "series_order": 5,
     "notes": null,
-    "created_at": "2024-01-01T04:31:00.000Z"
+    "created_at": "2024-01-01T04:39:00.000Z"
   },
   {
     "id": "bfbe7092-bbc1-4714-b45f-0349d23f52fc",
@@ -4911,7 +5055,7 @@
     "series_name": "Boys of Tommen",
     "series_order": 6,
     "notes": null,
-    "created_at": "2024-01-01T04:32:00.000Z"
+    "created_at": "2024-01-01T04:40:00.000Z"
   },
   {
     "id": "2c5840c5-c281-4d98-9348-0fa7192023d6",
@@ -4929,7 +5073,655 @@
     "series_name": null,
     "series_order": null,
     "notes": null,
-    "created_at": "2024-01-01T04:33:00.000Z"
+    "created_at": "2024-01-01T04:41:00.000Z"
+  },
+  {
+    "id": "7dd6fdc3-2395-3988-7717-410998225f0b",
+    "source_key": "quicksilver|callie hart",
+    "title": "Quicksilver",
+    "author": "Callie Hart",
+    "genre": "Fantasy Romance",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=rGIcEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "rGIcEQAAQBAJ",
+    "page_count": 593,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:42:00.000Z"
+  },
+  {
+    "id": "2188e918-31f3-733b-eac3-bec3c31b47d8",
+    "source_key": "brimstone|callie hart",
+    "title": "Brimstone",
+    "author": "Callie Hart",
+    "genre": "Fantasy Romance",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=Ppc2EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "Ppc2EQAAQBAJ",
+    "page_count": 670,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:43:00.000Z"
+  },
+  {
+    "id": "4c2e4e14-d583-d852-6a34-d3973be6e471",
+    "source_key": "the last testimony|veronica roth",
+    "title": "The Last Testimony",
+    "author": "Veronica Roth",
+    "genre": "Dystopian Sci Fi",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=MZrREQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "MZrREQAAQBAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:44:00.000Z"
+  },
+  {
+    "id": "86502ba7-19ea-4bf7-cb0d-849b2edb9dd8",
+    "source_key": "against the odds|liv arnett",
+    "title": "Against The Odds",
+    "author": "Liv Arnett",
+    "genre": "Romance",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": null,
+    "google_books_id": null,
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:45:00.000Z"
+  },
+  {
+    "id": "7939101b-cbaa-0be2-b946-9e102717e1f9",
+    "source_key": "the witch|freida mcfadden",
+    "title": "The Witch",
+    "author": "Freida McFadden",
+    "genre": "Thriller",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=VyHl0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "VyHl0QEACAAJ",
+    "page_count": 92,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:46:00.000Z"
+  },
+  {
+    "id": "2a307d96-6776-009e-9b5b-bb4389bf72fe",
+    "source_key": "hollywood, ending|john green",
+    "title": "Hollywood, Ending",
+    "author": "John Green",
+    "genre": "Contemporary Fiction",
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=S23LEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "S23LEQAAQBAJ",
+    "page_count": 263,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:47:00.000Z"
+  },
+  {
+    "id": "196c0473-2bfb-6525-43ce-b6c0f78c126a",
+    "source_key": "the book of azrael|amber v. nicole",
+    "title": "The Book of Azrael",
+    "author": "Amber V. Nicole",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=zqPbEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "zqPbEAAAQBAJ",
+    "page_count": 696,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:48:00.000Z"
+  },
+  {
+    "id": "10e64362-5900-041e-f891-a0deb5bf8cdb",
+    "source_key": "the calamity club|kathryn stockett",
+    "title": "The Calamity Club",
+    "author": "Kathryn Stockett",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=MeagEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "MeagEQAAQBAJ",
+    "page_count": 657,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:49:00.000Z"
+  },
+  {
+    "id": "cd22c0cb-e576-2030-3124-7f4df2ecaf11",
+    "source_key": "this book made me think of you|libby page",
+    "title": "This Book Made Me Think of You",
+    "author": "Libby Page",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=syMMEgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "syMMEgAAQBAJ",
+    "page_count": 417,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:50:00.000Z"
+  },
+  {
+    "id": "8c065588-2870-1efc-1fb4-aa3846f89157",
+    "source_key": "wish you were not here|lauren asher",
+    "title": "Wish You Were Not Here",
+    "author": "Lauren Asher",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=2YzkEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "2YzkEQAAQBAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:51:00.000Z"
+  },
+  {
+    "id": "ec8fbb6c-fdfd-9bc6-6d6e-d567501098b7",
+    "source_key": "avalon tower|c.n. crawford",
+    "title": "Avalon Tower",
+    "author": "C.N. Crawford",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=6zHG0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "6zHG0QEACAAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:52:00.000Z"
+  },
+  {
+    "id": "103b34e1-cf15-9de7-f6c2-d60580068253",
+    "source_key": "dead girls tell no tales|carissa ann lynch",
+    "title": "Dead Girls Tell No Tales",
+    "author": "Carissa Ann Lynch",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=LkDD0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "LkDD0QEACAAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:53:00.000Z"
+  },
+  {
+    "id": "194dadae-c0a0-fe9d-bf83-ff5e7f91d720",
+    "source_key": "john grebble is gone: a short story|peter james",
+    "title": "John Grebble Is Gone: A Short Story",
+    "author": "Peter James",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": null,
+    "google_books_id": null,
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:54:00.000Z"
+  },
+  {
+    "id": "00e6cda2-6e4f-2afe-5b3a-25416ef78ab4",
+    "source_key": "consider me|becka mack",
+    "title": "Consider Me",
+    "author": "Becka Mack",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=DLHZEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "DLHZEAAAQBAJ",
+    "page_count": 544,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:55:00.000Z"
+  },
+  {
+    "id": "95b9e372-8275-6922-e02e-5514ad7715b2",
+    "source_key": "time of your life|jessa hastings",
+    "title": "Time of Your Life",
+    "author": "Jessa Hastings",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=CK9fEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "CK9fEQAAQBAJ",
+    "page_count": 316,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:56:00.000Z"
+  },
+  {
+    "id": "24e5a6a7-e5a4-e81c-d14b-33f0aa4ff0e2",
+    "source_key": "the book tour|emily ohanjanians",
+    "title": "The Book Tour",
+    "author": "Emily Ohanjanians",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=acpmEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "acpmEQAAQBAJ",
+    "page_count": 321,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:57:00.000Z"
+  },
+  {
+    "id": "87158239-46da-91c7-8e6a-03c7837d0853",
+    "source_key": "violet thistlewaite is not a villain anymore|emily krempholtz",
+    "title": "Violet Thistlewaite Is Not a Villain Anymore",
+    "author": "Emily Krempholtz",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=zmlnEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "zmlnEQAAQBAJ",
+    "page_count": 370,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:58:00.000Z"
+  },
+  {
+    "id": "1d1283ff-adb3-a6e0-0454-561e6a35a573",
+    "source_key": "replaying the game|emily tudor",
+    "title": "Replaying the Game",
+    "author": "Emily Tudor",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=wd_w0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "wd_w0AEACAAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T04:59:00.000Z"
+  },
+  {
+    "id": "4b409397-9805-2e70-0d62-3840c9affaa9",
+    "source_key": "the vanishing cherry blossom bookshop|takuya asakura",
+    "title": "The Vanishing Cherry Blossom Bookshop",
+    "author": "Takuya Asakura",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=kBVGEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "kBVGEQAAQBAJ",
+    "page_count": 194,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:00:00.000Z"
+  },
+  {
+    "id": "8cec2e49-6967-7814-71f8-08362998470e",
+    "source_key": "honestly, i'm totally faking it|amanda gambill",
+    "title": "Honestly, I'm Totally Faking It",
+    "author": "Amanda Gambill",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=0_c0zwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "0_c0zwEACAAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:01:00.000Z"
+  },
+  {
+    "id": "8f22c745-b8b1-3b9f-d732-a18e1dce4668",
+    "source_key": "thus with a kiss i die|christina dodd",
+    "title": "Thus With a Kiss I Die",
+    "author": "Christina Dodd",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=U-4jEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "U-4jEQAAQBAJ",
+    "page_count": 353,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:02:00.000Z"
+  },
+  {
+    "id": "dd44b527-4f44-c07f-182c-c92e920b568e",
+    "source_key": "a little life|hanya yanagihara",
+    "title": "A Little Life",
+    "author": "Hanya Yanagihara",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=2caVCwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "2caVCwAAQBAJ",
+    "page_count": 737,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:03:00.000Z"
+  },
+  {
+    "id": "fccd7136-a7fc-2560-60a3-16b8eeb7660b",
+    "source_key": "killers of the flower moon: the osage murders and the birth of the fbi|david grann",
+    "title": "Killers of the Flower Moon: The Osage Murders and the Birth of the FBI",
+    "author": "David Grann",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=c64aCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "c64aCgAAQBAJ",
+    "page_count": 396,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:04:00.000Z"
+  },
+  {
+    "id": "978fe25d-a797-9597-f676-e15ca7027384",
+    "source_key": "lovelight farms|b.k. borison",
+    "title": "Lovelight Farms",
+    "author": "B.K. Borison",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=gkitEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "gkitEAAAQBAJ",
+    "page_count": 326,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:05:00.000Z"
+  },
+  {
+    "id": "50c6ee53-47ee-610c-e950-8b1ff1fefd92",
+    "source_key": "the house on biscayne bay|chanel cleeton",
+    "title": "The House on Biscayne Bay",
+    "author": "Chanel Cleeton",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=u27KEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "u27KEAAAQBAJ",
+    "page_count": 337,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:06:00.000Z"
+  },
+  {
+    "id": "ebd753b7-1e14-5201-f07c-ed71f59fc5f2",
+    "source_key": "the riviera house|natasha lester",
+    "title": "The Riviera House",
+    "author": "Natasha Lester",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": null,
+    "google_books_id": "llNbzgEACAAJ",
+    "page_count": 448,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:07:00.000Z"
+  },
+  {
+    "id": "96ff943d-2868-d652-2eda-80f8a63f585a",
+    "source_key": "the royal runaway|lindsay emory",
+    "title": "The Royal Runaway",
+    "author": "Lindsay Emory",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=UCdTDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "UCdTDwAAQBAJ",
+    "page_count": 225,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:08:00.000Z"
+  },
+  {
+    "id": "a522a5b5-7e20-f4fe-1d6b-fc29aa3b37aa",
+    "source_key": "nine rules to break when romancing a rake|sarah maclean",
+    "title": "Nine Rules to Break When Romancing a Rake",
+    "author": "Sarah MacLean",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=o9n6vwhyL18C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "o9n6vwhyL18C",
+    "page_count": 404,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:09:00.000Z"
+  },
+  {
+    "id": "f48da25c-63d9-9ce1-a717-186b24fa3bcd",
+    "source_key": "my favorite fake romance|elizabeth o'roark",
+    "title": "My Favorite Fake Romance",
+    "author": "Elizabeth O'Roark",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": null,
+    "google_books_id": null,
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:10:00.000Z"
+  },
+  {
+    "id": "912e41be-0051-427f-1e82-83505c4cf6b9",
+    "source_key": "haven't killed in years|amy k. green",
+    "title": "Haven't Killed in Years",
+    "author": "Amy K. Green",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=AeUIEgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "AeUIEgAAQBAJ",
+    "page_count": 369,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:11:00.000Z"
+  },
+  {
+    "id": "f723839d-b2cb-9e9c-bc31-208622d3b2a0",
+    "source_key": "bourbon & lies|victoria wilder",
+    "title": "Bourbon & Lies",
+    "author": "Victoria Wilder",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": null,
+    "google_books_id": null,
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:12:00.000Z"
+  },
+  {
+    "id": "375c4713-6158-a67a-e3ee-50ada11b884b",
+    "source_key": "the hysterical girls of st. bernadette's|hanna alkaf",
+    "title": "The Hysterical Girls of St. Bernadette's",
+    "author": "Hanna Alkaf",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=l1wdEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "l1wdEQAAQBAJ",
+    "page_count": 352,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:13:00.000Z"
+  },
+  {
+    "id": "d76ffb15-0e5f-a5ee-10a7-88327c0ce0de",
+    "source_key": "the society for soulless girls|laura steven",
+    "title": "The Society for Soulless Girls",
+    "author": "Laura Steven",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=-PQrzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "-PQrzgEACAAJ",
+    "page_count": null,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:14:00.000Z"
+  },
+  {
+    "id": "ac4d4282-3982-d1c0-f220-491e9b3fc054",
+    "source_key": "vita nostra|marina dyachenko",
+    "title": "Vita Nostra",
+    "author": "Marina Dyachenko",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=Mcl5swEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "Mcl5swEACAAJ",
+    "page_count": 458,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:15:00.000Z"
+  },
+  {
+    "id": "5fd5adb2-8926-3b36-aa0a-79ba3a621215",
+    "source_key": "babel|r.f. kuang",
+    "title": "Babel",
+    "author": "R.F. Kuang",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=5YCBzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "google_books_id": "5YCBzwEACAAJ",
+    "page_count": 688,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:16:00.000Z"
+  },
+  {
+    "id": "f7826fa2-7b1f-1a5a-1b40-f5346cc5ce59",
+    "source_key": "a thousand pieces of you|claudia gray",
+    "title": "A Thousand Pieces of You",
+    "author": "Claudia Gray",
+    "genre": null,
+    "status": "tbr",
+    "rating": null,
+    "date_started": null,
+    "date_finished": null,
+    "cover_url": "https://books.google.com/books/content?id=62mBAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+    "google_books_id": "62mBAwAAQBAJ",
+    "page_count": 214,
+    "series_name": null,
+    "series_order": null,
+    "notes": null,
+    "created_at": "2024-01-01T05:17:00.000Z"
   },
   {
     "id": "40bb1766-3e78-0e21-0fb5-89891dbb8a19",
@@ -4947,7 +5739,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:34:00.000Z"
+    "created_at": "2024-01-01T05:18:00.000Z"
   },
   {
     "id": "d1cd6422-da94-8c39-937f-184c234bf9d1",
@@ -4965,7 +5757,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:35:00.000Z"
+    "created_at": "2024-01-01T05:19:00.000Z"
   },
   {
     "id": "0d76fdb7-6776-ae2c-36ba-436177f8bae3",
@@ -4983,7 +5775,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:36:00.000Z"
+    "created_at": "2024-01-01T05:20:00.000Z"
   },
   {
     "id": "68427ed8-ae43-ed74-7294-5eb681043511",
@@ -5001,7 +5793,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:37:00.000Z"
+    "created_at": "2024-01-01T05:21:00.000Z"
   },
   {
     "id": "3fa089f2-c04f-7c4d-293b-efb31c54f3f5",
@@ -5019,7 +5811,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:38:00.000Z"
+    "created_at": "2024-01-01T05:22:00.000Z"
   },
   {
     "id": "a5354682-e42a-32ae-c71f-2b4a1664704a",
@@ -5037,7 +5829,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:39:00.000Z"
+    "created_at": "2024-01-01T05:23:00.000Z"
   },
   {
     "id": "515000b9-84e4-45cc-1e89-6d7001ca2f46",
@@ -5055,7 +5847,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:40:00.000Z"
+    "created_at": "2024-01-01T05:24:00.000Z"
   },
   {
     "id": "9e6c6f3a-c813-07cc-ccbf-5a8f8db3edb7",
@@ -5073,7 +5865,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:41:00.000Z"
+    "created_at": "2024-01-01T05:25:00.000Z"
   },
   {
     "id": "09174505-27db-3d3b-263a-13dc6a32bb0c",
@@ -5091,7 +5883,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:42:00.000Z"
+    "created_at": "2024-01-01T05:26:00.000Z"
   },
   {
     "id": "146edcbc-c6a1-da8f-7263-9c662df768ad",
@@ -5109,7 +5901,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:43:00.000Z"
+    "created_at": "2024-01-01T05:27:00.000Z"
   },
   {
     "id": "0d477cb3-7f3e-381e-1287-e67503c5f1d6",
@@ -5127,7 +5919,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:44:00.000Z"
+    "created_at": "2024-01-01T05:28:00.000Z"
   },
   {
     "id": "4bc392a9-44da-347d-d266-134a7bc94b30",
@@ -5145,7 +5937,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:45:00.000Z"
+    "created_at": "2024-01-01T05:29:00.000Z"
   },
   {
     "id": "30526dd0-c739-462a-7011-af789b9f3c5d",
@@ -5163,7 +5955,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:46:00.000Z"
+    "created_at": "2024-01-01T05:30:00.000Z"
   },
   {
     "id": "ff64b51b-4ec9-18c9-e9cf-7af95bae3b06",
@@ -5181,7 +5973,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:47:00.000Z"
+    "created_at": "2024-01-01T05:31:00.000Z"
   },
   {
     "id": "77f8ddb9-7516-21f0-6785-c86904885336",
@@ -5199,7 +5991,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:48:00.000Z"
+    "created_at": "2024-01-01T05:32:00.000Z"
   },
   {
     "id": "30a0f57f-7590-d788-12d5-84b3241e9e96",
@@ -5217,7 +6009,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:49:00.000Z"
+    "created_at": "2024-01-01T05:33:00.000Z"
   },
   {
     "id": "8a098a32-0ca1-861c-3554-3a71791c1859",
@@ -5235,7 +6027,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:50:00.000Z"
+    "created_at": "2024-01-01T05:34:00.000Z"
   },
   {
     "id": "265b3b87-aaea-9739-ea34-cf5b4fa0ee49",
@@ -5253,7 +6045,7 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:51:00.000Z"
+    "created_at": "2024-01-01T05:35:00.000Z"
   },
   {
     "id": "48d8f285-b398-14e4-bc1b-0620090b5952",
@@ -5271,6 +6063,6 @@
     "date_started": null,
     "date_finished": null,
     "notes": null,
-    "created_at": "2024-01-01T04:52:00.000Z"
+    "created_at": "2024-01-01T05:36:00.000Z"
   }
 ]

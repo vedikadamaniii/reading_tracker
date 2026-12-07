@@ -176,17 +176,22 @@ async function lookup(title, author) {
 
 const base = Date.parse('2024-01-01T00:00:00Z')
 const out = []
+const usedIds = new Set()
 let looked = 0
 for (const [i, b] of books.entries()) {
   const source_key = `${keyOf(b.title)}|${keyOf(b.author ?? '')}`
   const prev = previousByKey.get(source_key) ?? previousByLooseKey.get(looseSourceKey(b.title, b.author))
-  const id = idByKey.get(source_key) ?? prev?.id ?? fallbackId(b)
-  const series = seriesById.get(id) ?? prev
+  const firstId = idByKey.get(source_key) ?? prev?.id ?? fallbackId(b)
+  // A re-read is a second sheet row for a book already in this build. It
+  // keeps the first row's cover, series and title but gets its own id.
+  const id = usedIds.has(firstId) ? fallbackId({ title: source_key, author: 'reread' }) : firstId
+  usedIds.add(id)
+  const series = seriesById.get(firstId) ?? prev
   const book = {
     id,
     source_key,
     ...b,
-    title: renames.get(id) ?? prev?.title ?? b.title,
+    title: renames.get(firstId) ?? prev?.title ?? b.title,
     cover_url: b.cover_url ?? prev?.cover_url ?? null,
     google_books_id: b.google_books_id ?? prev?.google_books_id ?? null,
     page_count: b.page_count ?? prev?.page_count ?? null,
